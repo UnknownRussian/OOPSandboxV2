@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOPSandboxV2", "OOPSandboxV2.csproj", "{D39BC914-BCC0-82B4-5EE2-34FF99BAF811}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D39BC914-BCC0-82B4-5EE2-34FF99BAF811}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D39BC914-BCC0-82B4-5EE2-34FF99BAF811}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D39BC914-BCC0-82B4-5EE2-34FF99BAF811}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D39BC914-BCC0-82B4-5EE2-34FF99BAF811}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7F1835DD-D545-4B71-BBE4-5387829A8FFC}
+	EndGlobalSection
+EndGlobal
